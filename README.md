@@ -1,34 +1,20 @@
 # Spengeman Natal Charts
 
-Static HTML site — no build step, no dependencies, no server required.
-All CSS and JS is inlined directly into each page.
+Static natal and synastry astrology chart pages for the family (Dan, Michelle, Lillian, Nolan, Maybelle), including pairwise synastry readings between family members.
 
-## File Structure
+## File structure
 
-```
-index.html        ← Landing page
-dan.html          ← Dan's chart
-lillian.html      ← Lillian's chart
-nolan.html        ← Nolan's chart
-maybelle.html     ← Maybelle's chart
-README.md
-```
+- `index.html` — landing page
+- `dan.html`, `lillian.html`, `nolan.html`, `maybelle.html`, `michelle.html` — individual natal charts
+- `*-synastry.html` — pairwise synastry readings (e.g. `dan-lillian-synastry.html`)
+- `astronomy.min.js`, `transits.js` — chart calculation logic
+- `changelog.html` — changes over time
+- No build step, no server required; all CSS/JS is inlined or bundled per page
 
-## Push to GitHub Pages
+## Hosting on GitHub Pages
 
-```bash
-git init
-git add .
-git commit -m "Initial natal chart site"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
+Already hosted at `https://danspengeman-creator.github.io/natal/`. To redeploy after changes, just commit and push to `main`.
 
-Then: GitHub repo → Settings → Pages → Source: Deploy from branch → main / (root) → Save.
+## Updating a chart
 
-Your site will be live at: https://YOUR_USERNAME.github.io/YOUR_REPO/
-
-## Updating a Chart
-
-Open the relevant `.html` file. All content is plain HTML — find the section you want to edit and change it directly. No build step needed — just save and push.
+Open the relevant `.html` file directly, all content is plain HTML/JS, edit in place and push.
